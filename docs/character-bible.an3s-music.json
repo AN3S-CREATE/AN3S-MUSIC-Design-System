@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AN3S-Music Character Continuity Bible",
+  "version": "1.0.0",
+  "status": "Specification baseline; likeness authorization and identity-reference approval remain required before public digital-twin use.",
+  "referenceAssets": [
+    { "path": "../assets/brand/an3s-key-visual.webp", "role": "Verified parent AN3S key visual; use as visual reference only after likeness rights are confirmed." },
+    { "path": "../../user_supplied/assets/covers/portrait/A Room That’s Yours Alone P.png", "role": "User-supplied music artwork; not a canonical identity reference." },
+    { "path": "../../user_supplied/assets/covers/landscape/A Room That’s Yours Alone.png", "role": "User-supplied landscape cover; not a canonical identity reference." }
+  ],
+  "identity": {
+    "triggerToken": "AN3S_MUSIC_ARTIST_T1",
+    "persona": "AN3S-Music artist and producer persona",
+    "baseline": "Adult South African man with warm-light skin tone, calm commanding presence, composed direct gaze, and tailored dark wardrobe.",
+    "anchors": {
+      "hair": "Dark brown; short sides; neatly swept back or side-parted; slight natural top volume.",
+      "eyewear": "Dark thin-framed rectangular glasses; level top bar; narrow bridge; temples aligned to ears; eyes remain fully visible.",
+      "facialHair": "Neatly trimmed mustache and connected goatee/chin beard; light cheek stubble; consistent edge, density and length.",
+      "expression": "Composed focus and restrained knowing intensity; avoid stock-star grin.",
+      "wardrobeBase": "Dark tailored blazer, jacket or structured overshirt with understated texture.",
+      "lighting": "Camera-left pink rim, camera-right cyan or blue rim, neutral skin key, one halo behind head and shoulders."
+    },
+    "stylizationTiers": [
+      { "id": "T1", "name": "Photoreal / Digital Twin", "headRatio": "7.5–8 heads", "use": "Flagship covers, press assets and realism-led video", "consent": "Written likeness and use approval required before public digital-twin use." },
+      { "id": "T2", "name": "Semi-Real / Neon Graphic", "headRatio": "7–7.5 heads", "use": "Lyric sequences, thumbnails, merch and Canvas keyframes" },
+      { "id": "T3", "name": "Low-Detail Silhouette", "headRatio": "Iconic head and shoulder shape", "use": "Avatars, small DSP tiles, pins and stage backdrops", "asset": "../assets/templates/tier-3-silhouette.svg" }
+    ],
+    "silhouetteLandmarks": ["swept hair contour", "rectangular glasses line", "connected chin beard", "structured shoulder line", "distinct blazer collar", "single halo arc"],
+    "threeSecond48pxTest": "At 48px, retain swept hair, glasses rectangle, chin-beard break, jacket collar and one partial halo. At 32px, drop facial hair detail and keep glasses plus hair silhouette. At 16px, use only the approved parent mark or a simple T3 head-and-shoulder silhouette."
+  },
+  "proportionsAndPerformance": {
+    "camera": "85mm equivalent for character reference sheets to reduce nose distortion.",
+    "defaultPose": "Weighted balanced stance; shoulders level; relaxed hands; deliberate conductor, console-focus, mic-grip or chin-rest gestures.",
+    "avoid": ["hunched generic pop-star pose", "unmotivated hand gestures", "face paint", "extra fingers", "unrequested age change"]
+  },
+  "expressions": [
+    { "id": "E01", "name": "Neutral Authority", "context": "Flagship baseline", "geometry": "Brow level; eyes direct; mouth closed and relaxed.", "glasses": "Clear eyes; minimal cyan edge reflection.", "guard": "No exaggerated smile." },
+    { "id": "E02", "name": "Studio Focus", "context": "Arrangement or mix review", "geometry": "Eyes slightly narrowed and angled down; jaw relaxed.", "glasses": "No glare across pupils.", "guard": "Do not imply anger." },
+    { "id": "E03", "name": "Mid-Verse Narrative", "context": "Story-led vocal", "geometry": "Lips softly parted; engaged eyes; brow neutral.", "glasses": "Small outer-rim highlight only.", "guard": "Keep mouth natural." },
+    { "id": "E04", "name": "Chorus Intensity", "context": "Sustained vocal peak", "geometry": "Brow engaged; jaw set without strain.", "glasses": "Pink and cyan rim rise, eyes remain readable.", "guard": "No clipping white facial highlights." },
+    { "id": "E05", "name": "Pre-Drop Calm", "context": "Silence before drop", "geometry": "Still gaze; closed mouth; low tension.", "glasses": "Controlled narrow rim glint.", "guard": "No motion streaks." },
+    { "id": "E06", "name": "Crowd-Drop Release", "context": "Live peak", "geometry": "Subtle asymmetric smile; genuine eye lift.", "glasses": "Keep both pupils clear.", "guard": "Use sparingly; no forced grin." },
+    { "id": "E07", "name": "Reflective Acoustic", "context": "Raw acoustic passage", "geometry": "Soft off-camera gaze; eased jaw.", "glasses": "Low reflection; reduce colored rim intensity.", "guard": "Preserve natural skin tone." },
+    { "id": "E08", "name": "Whisper / Intimate", "context": "Close vocal or quiet verse", "geometry": "Soft eyes; lips barely parted.", "glasses": "Tiny outer-edge highlight.", "guard": "Avoid seductive stock posing." },
+    { "id": "E09", "name": "Unfiltered Studio Laugh", "context": "Candid BTS only", "geometry": "Natural open laugh and cheek lift.", "glasses": "Natural reflections only.", "guard": "Do not use as flagship identity frame." },
+    { "id": "E10", "name": "Glasses-Glint Calculation", "context": "Short teaser", "geometry": "Direct gaze; calm closed mouth.", "glasses": "One thin horizontal rim reflection; pupils visible.", "guard": "Maximum one in ten campaign frames." },
+    { "id": "E11", "name": "Chaos Glitch", "context": "Drop peak only", "geometry": "Small head tilt; focused jaw.", "glasses": "Motion on outer frame only.", "guard": "Keep flash rate under 3 Hz and avoid repeated strobe." },
+    { "id": "E12", "name": "Mentor Bridge", "context": "Parent-brand crossover", "geometry": "Composed half-smile; direct eye contact.", "glasses": "Clear lenses, low glare.", "guard": "Retain executive authority." }
+  ],
+  "visemes": {
+    "A": "Jaw open medium; tongue low; lips neutral.",
+    "E": "Jaw slightly open; lips spread; corners stable.",
+    "I": "Jaw narrow; lips spread; teeth visible only as needed.",
+    "O": "Lips rounded; jaw medium; no protrusion exaggeration.",
+    "U": "Lips rounded and forward; jaw narrow.",
+    "F_V": "Upper teeth touch lower lip; release smoothly.",
+    "M_B_P": "Lips closed; brief seal; release on plosive.",
+    "L": "Tongue tip rises; lips relaxed.",
+    "TH": "Tongue lightly visible between teeth; avoid overextension.",
+    "REST": "Lips relaxed; jaw neutral; preserve breathing motion."
+  },
+  "wardrobe": [
+    { "id": "W1", "name": "Flagship Stage / Headliner", "garments": "Matte obsidian architectural jacket; concealed pink left-seam and cyan right-seam piping; tonal collared shirt or mock neck; small pink 3 lapel pin; minimal rings.", "lighting": "Full dual-rim, one halo." },
+    { "id": "W2", "name": "Studio / Architect", "garments": "Structured dark overshirt or fitted tee; studio headphones with left pink and right cyan rings; wristwatch; console context.", "lighting": "Controlled contrast; no lens glare." },
+    { "id": "W3", "name": "Street / Promo / Editorial", "garments": "Tailored dark trench or bomber over knitwear; subtle circuit-embossed weave; dark boots or sneakers.", "lighting": "Neon practicals with neutral skin fill." },
+    { "id": "W4", "name": "Acoustic / Raw / Intimate", "garments": "Charcoal knit or rolled-sleeve dark shirt; minimal hardware.", "lighting": "Reduced rim strength and warmer neutral key." },
+    { "id": "W5", "name": "Executive Crossover", "garments": "Tailored dark navy blazer and open-collar light-blue dress shirt, matching the approved parent founder reference where likeness is confirmed.", "lighting": "Neutral key; subtle pink-left and cyan-right edge." }
+  ],
+  "materials": {
+    "skin": { "subsurfaceWeight": 0.16, "roughness": 0.46, "specular": 0.32, "rule": "Physically based subsurface scattering; protect natural warm-light complexion; no neon face contamination." },
+    "wool": { "metallic": 0, "roughness": 0.78, "sheen": 0.12, "rule": "Matte wool blend with restrained fibers." },
+    "satin": { "metallic": 0.04, "roughness": 0.33, "rule": "Small trim accents only." },
+    "metal": { "metallic": 0.72, "roughness": 0.38, "rule": "Brushed gunmetal hardware." },
+    "carbonWeave": { "metallic": 0.18, "roughness": 0.55, "rule": "Low-contrast iridescent weave." },
+    "eyewear": { "ior": 1.52, "roughness": 0.12, "rule": "Optical clear lenses; reflections kept outside pupil area." }
+  },
+  "signatureProps": [
+    "Modular analog synth with readable patch leads and no invented labels",
+    "Condenser microphone with one dual-color ring, pink left and cyan right",
+    "Matte-black controller or keytar with restrained cyan status details",
+    "Engraved in-ear monitors with dark shells",
+    "Holographic vinyl disc with one halo-like reflection",
+    "Compact cassette artifact with simple geometric window"
+  ],
+  "lighting": {
+    "key": { "kelvin": "5000K–5600K", "position": "camera-front, 30–45 degrees off axis", "intensityPercent": 45, "purpose": "Neutral skin and eye detail." },
+    "pinkRim": { "position": "camera-left", "hueToken": "pink", "intensityRatio": "0.28–0.36 of key" },
+    "cyanRim": { "position": "camera-right", "hueToken": "cyan", "intensityRatio": "0.28–0.36 of key" },
+    "halo": { "count": 1, "placement": "behind head and shoulders", "sequence": "pink left, violet midpoint, blue/cyan right" },
+    "fill": { "ratio": "0.40–0.50 of key", "purpose": "Keep cheek and beard detail readable." },
+    "glasses": "Place key 30–45 degrees off-axis; allow only outer-edge neon reflection; maintain visible pupils and irises."
+  },
+  "rig": {
+    "bodyHierarchy": ["root", "pelvis", "spine_01", "spine_02", "chest", "neck", "head", "clavicle_l", "arm_l", "hand_l", "clavicle_r", "arm_r", "hand_r", "leg_l", "foot_l", "leg_r", "foot_r"],
+    "blendshapeGroups": ["brow", "eyeBlink", "eyeAim", "jawOpen", "lipSeal", "lipRound", "lipSpread", "cheek", "smile", "visemeA", "visemeE", "visemeI", "visemeO", "visemeU", "visemeFV", "visemeMBP", "visemeL", "visemeTH"],
+    "lod": { "hero": "90k–140k triangles", "mid": "35k–60k triangles", "mobile": "8k–18k triangles", "silhouette": "2D SVG or 1k–3k triangles" },
+    "physics": "Low-amplitude hair and jacket-hem secondary motion; disable under reduced motion and for still artwork.",
+    "hostCompatibility": {
+      "blender": "Use the named bone hierarchy and facial shape-key groups; keep non-destructive source rig and export a retarget map.",
+      "unrealEngine": "Import the same neutral pose and map facial controls to the project's selected MetaHuman or custom rig; validate glasses and beard collision manually.",
+      "live2d": "Separate hair, glasses, face, beard, collar and rim-light planes; map blink, gaze, jaw and viseme controls to the listed blendshape groups.",
+      "hdrAndLut": "HDRI and LUT files are not included; build a neutral-key look and store approved show-specific LUTs with each render manifest."
+    },
+    "colorManagement": "Use a neutral display transform and approved sRGB tokens; validate a separate Display-P3 derivative only on target device."
+  },
+  "antiDrift": [
+    { "failure": "Age or face shape drift", "prevention": "Use approved reference and fixed focal length; compare brow, jaw and cheek landmarks before accepting a frame." },
+    { "failure": "Glasses disappear or change shape", "prevention": "Lock thin rectangular frame, bridge and temple alignment; check both eyes at thumbnail size." },
+    { "failure": "Beard changes density or disconnects", "prevention": "Preserve trimmed mustache-to-goatee connection and light cheek stubble." },
+    { "failure": "Pink and cyan swap sides", "prevention": "Annotate camera-left as pink and camera-right as cyan in every prompt and review." },
+    { "failure": "Extra fingers or malformed gear", "prevention": "Keep hands visible and separated; inspect contact points and instrument geometry." },
+    { "failure": "Neon contaminates skin", "prevention": "Neutral key at 5000K–5600K with 40–50 percent fill; keep colored light on rim planes." },
+    { "failure": "Multiple halos or religious motifs", "prevention": "One continuous halo only; no wings, nested rings or religious iconography." },
+    { "failure": "Daylight washout or white suit", "prevention": "Use dark wardrobe and night environment; block daylight and bright white clothing." }
+  ],
+  "collaborationRules": {
+    "guest": "Keep guest likeness consent separate. Give collaborators equal visual respect; do not imply endorsement or ownership without agreement.",
+    "lighting": "Use balanced pink-left/cyan-right light across both subjects; avoid making a guest conform to a different identity.",
+    "halo": "One shared halo for a duo or one reduced halo behind the lead; never stack halos.",
+    "parentMark": "Keep the official parent mark at its canonical clear-space and minimum-size rules; no competing guest logo inside its clear-space."
+  },
+  "eraMap": [
+    { "era": "Era 0", "range": "2000–2002", "name": "Foundations", "marker": "pre-establishment" },
+    { "era": "Era 1", "range": "2003–2014", "name": "Signal Debut", "marker": "Est. 2003" },
+    { "era": "Era 2", "range": "2015–2026", "name": "Chaos Synthesis", "marker": "current-year marker" },
+    { "era": "Future", "range": "2027 onward", "name": "Open Strata", "marker": "add years without changing historic ticks" }
+  ],
+  "negativePrompt": "No altered identity, no unapproved facial age shift, no missing or round glasses, no disconnected or bushy beard, no clean-shaven variation, no extra fingers, no malformed instruments, no additional halo, no wings, no religious symbols, no cyan lead light on camera-left, no pink lead light on camera-right, no magenta or cyan skin, no daylight, no white suit, no random neon face paint, no unreadable fake logos, no text distortion, no watermark, no stock pop-star pose.",
+  "consentAndDisclosure": {
+    "likeness": "Record written likeness, image and training-use permission before public digital-twin generation or dataset use.",
+    "training": "Keep reference originals immutable; restrict dataset access; record source and permission for every frame.",
+    "aiDisclosure": "Choose Human Original, Hybrid / AI-Assisted or AI-Experimental per release after contributor and distributor review; do not infer from visuals."
+  }
+}

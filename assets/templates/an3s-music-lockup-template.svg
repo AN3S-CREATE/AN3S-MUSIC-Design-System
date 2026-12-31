@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" role="img" aria-labelledby="title desc">
+  <title id="title">AN3S-Music locked-slot alignment template</title>
+  <desc id="desc">Uses the unchanged parent wordmark in its official asset slot, with MUSIC beneath it and clear-space guides.</desc>
+  <rect x="1" y="1" width="558" height="338" rx="18" fill="#03041d" stroke="#fb49b6" stroke-width="2"/>
+  <image href="../brand/an3s-wordmark.svg" x="108" y="108" width="344" height="91" preserveAspectRatio="xMidYMid meet"/>
+  <text x="280" y="248" text-anchor="middle" fill="#ffffff" font-family="Montserrat, Segoe UI, sans-serif" font-size="18" font-weight="600" letter-spacing="8">MUSIC</text>
+  <path d="M17 92v156M543 92v156" stroke="#48e1fd" stroke-width="1" stroke-dasharray="4 6"/>
+  <text x="18" y="86" fill="#b2b1b6" font-family="Montserrat, Segoe UI, sans-serif" font-size="8" letter-spacing="1">CLEAR SPACE</text>
+  <text x="542" y="86" text-anchor="end" fill="#b2b1b6" font-family="Montserrat, Segoe UI, sans-serif" font-size="8" letter-spacing="1">CLEAR SPACE</text>
+</svg>

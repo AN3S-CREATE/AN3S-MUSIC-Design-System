@@ -1,0 +1,3 @@
+# Ephemeral agent working state (keep .index/ committed)
+.agents/
+.index/*.local.md

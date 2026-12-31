@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 96" role="img" aria-labelledby="title desc">
+  <title id="title">Explicit content</title><desc id="desc">Neon Night disclosure badge with clear, high-contrast text.</desc>
+  <rect x="2" y="2" width="236" height="92" rx="10" fill="#03041d" stroke="#fb49b6" stroke-width="4"/>
+  <path d="M15 15h30M15 81h30M195 15h30M195 81h30" stroke="#48e1fd" stroke-width="2"/>
+  <text x="120" y="43" text-anchor="middle" fill="#ffffff" font-family="Montserrat, Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="2">PARENTAL</text>
+  <text x="120" y="70" text-anchor="middle" fill="#ffffff" font-family="Montserrat, Segoe UI, sans-serif" font-size="21" font-weight="800" letter-spacing="3">ADVISORY</text>
+  <text x="120" y="88" text-anchor="middle" fill="#85f5fd" font-family="Montserrat, Segoe UI, sans-serif" font-size="10" font-weight="600" letter-spacing="2">EXPLICIT CONTENT</text>
+</svg>

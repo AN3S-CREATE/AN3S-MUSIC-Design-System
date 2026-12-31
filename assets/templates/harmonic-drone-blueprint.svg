@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">Harmonic Drone geometric blueprint</title>
+  <desc id="desc">A minimal floating geometric audio companion made from one faceted core, one halo and cyan circuit nodes. It has no face or mascot features.</desc>
+  <circle cx="160" cy="160" r="112" stroke="#fb49b6" stroke-width="2"/>
+  <path d="M160 72 208 100v55l-48 28-48-28v-55zM160 183v65M112 155l-35 20M208 155l35 20M136 86l24-14 24 14" stroke="#fb49b6" stroke-width="2"/>
+  <path d="M136 100h48v55l-24 14-24-14zM160 117v26M148 130h24" stroke="#48e1fd" stroke-width="2"/>
+  <circle cx="77" cy="175" r="5" stroke="#48e1fd" stroke-width="2"/>
+  <circle cx="243" cy="175" r="5" stroke="#48e1fd" stroke-width="2"/>
+  <circle cx="160" cy="248" r="5" stroke="#48e1fd" stroke-width="2"/>
+  <path d="M80 214h28M212 214h28M160 260v22M65 66l12 12M255 66l-12 12" stroke="#48e1fd" stroke-width="2"/>
+  <path d="M116 247h20M184 247h20" stroke="#d0ccd852" stroke-width="1"/>
+</svg>

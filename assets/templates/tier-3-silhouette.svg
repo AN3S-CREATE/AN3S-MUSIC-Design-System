@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title desc" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">Tier 3 artist silhouette</title><desc id="desc">A low-detail executive producer silhouette: swept hair, rectangular glasses, connected goatee and tailored collar.</desc>
+  <path d="M9 43c1-8 5-12 11-14M39 43c-1-8-5-12-11-14M20 29h8M16 18c0-7 4-11 8-11s8 4 8 11v5c0 5-4 9-8 9s-8-4-8-9z" stroke="#fb49b6" stroke-width="2"/>
+  <path d="M16 20h7v5h-7zM25 20h7v5h-7zM23 22h2M19 30l5 4 5-4M17 40l7-6 7 6M13 15c2-8 8-11 14-9 3 1 5 3 6 7" stroke="#48e1fd" stroke-width="2"/>
+</svg>

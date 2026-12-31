@@ -1,0 +1,51 @@
+/** Additive Tailwind extension. Parent token values match the verified source. */
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        'an3s-void': '#000000',
+        'an3s-deep-space': '#03041d',
+        'an3s-panel': '#080a24',
+        'an3s-nebula': '#250533',
+        'an3s-line': '#d0ccd852',
+        'an3s-line-strong': '#b2b1b68c',
+        'an3s-ink': '#ffffff',
+        'an3s-ink-soft': '#e3e5e5',
+        'an3s-ink-muted': '#b2b1b6',
+        'an3s-pink': '#fb49b6',
+        'an3s-violet': '#9020ca',
+        'an3s-blue': '#2476f0',
+        'an3s-cyan': '#48e1fd',
+        'an3s-pink-glow': '#f589d7',
+        'an3s-violet-glow': '#d395f0',
+        'an3s-cyan-glow': '#85f5fd',
+        'an3s-on-glow': '#03041d',
+        'an3s-link': '#85f5fd',
+        'an3s-focus': '#48e1fd',
+        'an3s-danger': '#f2564a',
+        'an3s-on-danger': '#03041d',
+        'an3s-success': '#8af5b6',
+        'an3s-on-success': '#03041d',
+      },
+      fontFamily: {
+        sans: ['Montserrat', 'Segoe UI', 'system-ui', 'sans-serif'],
+        mono: ['ui-monospace', 'Cascadia Code', 'SF Mono', 'Menlo', 'Consolas', 'monospace'],
+      },
+      spacing: { 'music-grid': '8px', 'music-panel': '24px', 'music-group': '32px', 'music-safe': '72px' },
+      borderRadius: { 'an3s-panel': '18px', 'an3s-tab': '10px' },
+      boxShadow: {
+        'an3s-pink': '0 0 14px #fb49b659, 0 0 40px #fb49b626',
+        'an3s-blue': '0 0 14px #2476f066, 0 0 40px #2476f02e',
+        'an3s-cyan': '0 0 12px #48e1fd66, 0 0 32px #48e1fd26',
+        'an3s-focus': '0 0 0 2px #03041d, 0 0 0 4px #48e1fd',
+      },
+      zIndex: { 'music-starfield': '0', 'music-nebula': '10', 'music-signal': '20', 'music-halo': '30', 'music-character': '40', 'music-hud': '50', 'music-tab': '60', 'music-cta': '70' },
+      transitionDuration: { 'music-fast': '120ms', 'music-base': '240ms', 'music-slow': '420ms', 'music-breath': '4000ms' },
+      backgroundImage: {
+        'an3s-gradient-neon': 'linear-gradient(90deg, #fb49b6 0%, #9020ca 50%, #2476f0 100%)',
+        'an3s-gradient-glow': 'linear-gradient(90deg, #f589d7 0%, #d395f0 50%, #85f5fd 100%)',
+        'an3s-gradient-space': 'radial-gradient(120% 90% at 15% 110%, #250533 0%, #03041d 55%, #000000 100%)',
+      },
+    },
+  },
+};

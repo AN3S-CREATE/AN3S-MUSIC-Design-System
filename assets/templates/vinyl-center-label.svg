@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">AN3S-Music vinyl center label</title>
+  <desc id="desc">Twelve-inch record label artwork with concentric graphic-block arcs and a 84-unit diameter spindle-hole safe area.</desc>
+  <circle cx="600" cy="600" r="560" fill="#03041d" stroke="#fb49b6" stroke-width="4"/>
+  <circle cx="600" cy="600" r="510" fill="none" stroke="#48e1fd" stroke-width="2"/>
+  <circle cx="600" cy="600" r="440" fill="none" stroke="#fb49b6" stroke-width="2"/>
+  <path d="M600 40A560 560 0 0 1 1160 600" fill="none" stroke="#48e1fd" stroke-width="12"/>
+  <path d="M600 90A510 510 0 0 0 90 600" fill="none" stroke="#fb49b6" stroke-width="12"/>
+  <path d="M260 600h680M600 260v680" stroke="#d0ccd852" stroke-width="1"/>
+  <image href="../brand/an3s-wordmark.svg" x="428" y="365" width="344" height="91" preserveAspectRatio="xMidYMid meet"/>
+  <text x="600" y="510" text-anchor="middle" fill="#85f5fd" font-family="Montserrat, Segoe UI, sans-serif" font-size="20" font-weight="600" letter-spacing="7">MUSIC</text>
+  <text x="600" y="735" text-anchor="middle" fill="#e3e5e5" font-family="Montserrat, Segoe UI, sans-serif" font-size="24" font-weight="500">TITLE SLOT · CATALOG SLOT · SIDE A/B</text>
+  <circle cx="600" cy="600" r="42" fill="#03041d" stroke="#b2b1b68c" stroke-width="2"/>
+  <circle cx="600" cy="600" r="5" fill="none" stroke="#48e1fd" stroke-width="2"/>
+  <text x="600" y="1030" text-anchor="middle" fill="#b2b1b6" font-family="Montserrat, Segoe UI, sans-serif" font-size="14" letter-spacing="3">SPINDLE SAFE ZONE: Ø 84 / KEEP TYPE OUTSIDE</text>
+</svg>

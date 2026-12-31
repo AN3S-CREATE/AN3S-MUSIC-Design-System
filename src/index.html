@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AN3S-Music component preview</title>
+  <link rel="stylesheet" href="../an3s-music.css">
+</head>
+<body>
+  <main class="an3s-shell">
+    <header>
+      <img src="../assets/brand/an3s-wordmark.svg" alt="AN3S" width="172" height="46">
+      <p class="an3s-eyebrow">Music-native components</p>
+      <h1 class="an3s-title">Signal &amp; silence</h1>
+      <p class="an3s-body">A dark-ground component preview for release playback, stems, track credits and one clear action.</p>
+    </header>
+
+    <section class="an3s-panel grain" aria-labelledby="player-heading" style="margin-top:32px">
+      <span class="an3s-panel__tab">Player</span>
+      <div class="an3s-panel__content">
+        <h2 id="player-heading" class="an3s-eyebrow">Visual interaction preview</h2>
+        <div class="music-player" data-player>
+          <button class="music-player__control" type="button" data-play aria-label="Start visual preview" aria-pressed="false">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M15 9l22 15-22 15z" fill="none" stroke="#fb49b6" stroke-width="2" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="music-player__track">
+            <p class="music-player__title">A Room That’s Yours Alone</p>
+            <p class="music-player__artist">AN3S-Music · visual player prototype</p>
+          </div>
+          <span class="an3s-chip an3s-tabular">120 BPM</span>
+          <div class="music-player__timeline">
+            <span class="music-player__time" data-time>00:00</span>
+            <div class="waveform" role="slider" tabindex="0" aria-label="Preview position" aria-valuemin="0" aria-valuemax="222" aria-valuenow="0" data-scrubber>
+              <span class="waveform__playhead" data-playhead></span>
+            </div>
+            <span class="music-player__time">03:42</span>
+          </div>
+        </div>
+        <p class="an3s-eyebrow" aria-live="polite" data-status style="margin-top:16px">Preview is visual only. Connect an approved master recording for audio playback.</p>
+      </div>
+    </section>
+
+    <section class="an3s-panel" aria-labelledby="tracklist-heading" style="margin-top:24px">
+      <span class="an3s-panel__tab">Tracklist</span>
+      <div class="an3s-panel__content">
+        <h2 id="tracklist-heading" class="an3s-eyebrow">Release sequence</h2>
+        <ol class="tracklist">
+          <li class="tracklist__row"><span class="tracklist__number">01</span><span class="tracklist__name">Signal Before the Drop</span><span class="tracklist__kind">Single</span><span class="tracklist__duration">03:42</span></li>
+          <li class="tracklist__row"><span class="tracklist__number">02</span><span class="tracklist__name">Borrowed Sand</span><span class="tracklist__kind">Hybrid</span><span class="tracklist__duration">04:06</span></li>
+          <li class="tracklist__row"><span class="tracklist__number">03</span><span class="tracklist__name">A Room That’s Yours Alone</span><span class="tracklist__kind">Acoustic</span><span class="tracklist__duration">03:18</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="an3s-panel" aria-labelledby="stems-heading" style="margin-top:24px">
+      <span class="an3s-panel__tab">Production</span>
+      <div class="an3s-panel__content">
+        <h2 id="stems-heading" class="an3s-eyebrow">Stem &amp; provenance map</h2>
+        <div class="stems an3s-code">
+          <div class="stems__item"><strong>VOCAL / PINK</strong><span>Lead, doubles, harmonies</span></div>
+          <div class="stems__item"><strong>HARMONY / VIOLET</strong><span>Transition and bridge</span></div>
+          <div class="stems__item"><strong>ENGINE / CYAN</strong><span>Synths, drums, DSP</span></div>
+          <div class="stems__item"><strong>ORIGIN / REVIEW</strong><span>Disclosure confirmed per release</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="an3s-panel" aria-labelledby="cta-heading" style="margin-top:24px">
+      <span class="an3s-panel__tab">Chaos Gap</span>
+      <div class="an3s-panel__content chaos-gap">
+        <div class="chaos-gap__offer">
+          <h2 id="cta-heading">Hold the silence</h2>
+          <p>One release action. Date and destination are supplied by the release manager.</p>
+          <button class="an3s-button an3s-button--primary" type="button">Pre-save release</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="player.js" defer></script>
+</body>
+</html>
