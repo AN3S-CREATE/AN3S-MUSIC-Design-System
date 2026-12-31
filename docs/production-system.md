@@ -2,7 +2,7 @@
 
 ## Executive position
 
-AN3S-Music is the music imprint, artist persona and experimental-audio practice within the parent AN3S identity. It carries the parent Neon Night design language into releases while keeping the parent wordmark geometry and executive advisory role intact.
+AN3S-Music is the music imprint and experimental-audio practice within the parent AN3S identity. Its supplied campaign designs contain two distinct fictional story characters, documented separately in the character continuity bible. Neither character is a portrait of the user. The imprint carries the parent Neon Night design language into releases while keeping the parent wordmark geometry and executive advisory role intact.
 
 The sonic translation is consistent across genres: **pink asks** through lead voice, lyric, analog source and human impulse; **cyan answers** through programming, synths, drums, DSP and mastering; violet bridges harmony, reverb and transition but never carries text. The Chaos Gap is a controlled silence or a single action between lead and answer.
 
@@ -117,7 +117,7 @@ Neon RGB values do not guarantee a CMYK match. Keep the sRGB master, request a p
 | English/Afrikaans diacritics | Font fallback corrupts lyrics | Use exact font stack, test all requested accented glyphs and proof exports at final size |
 | Small-size logo | Glow blurs at small display; portrait details collapse | Glow at 120px+; flat parent wordmark from 72–120px; parent mark below 72px; use T3 silhouette only at 48px contexts |
 | Strobe and photosensitivity | Repeated rapid luminance changes | Keep flash cadence below 3Hz, prefer no full-field flash, honor reduced motion |
-| Character drift | Face, glasses, beard, side lighting or gear changes shot-to-shot | Anchor-first generation, fixed seed per batch, reference checksum and five-point identity review |
+| Character drift | C01 and C02 are merged, swapped or given unsupported features | Keep separate packaged model boards as anchors; compare each result against its own board and record unsupported areas as GAP |
 | AI origin uncertainty | Badge overstates or hides contribution | Set Human Original, Hybrid / AI-Assisted or AI-Experimental only after contributor and release review |
 | Parent file missing | Fake wordmark, broken path or accidental redraw | Keep parent slot locked; verify official file exists; halt that composition until source asset is available |
 

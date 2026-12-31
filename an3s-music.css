@@ -104,6 +104,7 @@ button, input { font: inherit; }
 .music-player__title { overflow: hidden; margin: 0 0 4px; color: var(--an3s-ink); text-overflow: ellipsis; white-space: nowrap; }
 .music-player__artist { margin: 0; color: var(--an3s-ink-muted); font-size: 13px; }
 .music-player__timeline { display: grid; grid-template-columns: auto minmax(0,1fr) auto; gap: 10px; align-items: center; margin-top: 10px; }
+.music-player__timeline { grid-column: 1 / -1; }
 .music-player__time { color: var(--an3s-ink-muted); font-family: ui-monospace, "Cascadia Code", monospace; font-size: 12px; font-variant-numeric: tabular-nums; }
 .waveform { position: relative; height: 28px; overflow: hidden; border-radius: 6px; background: linear-gradient(90deg, var(--an3s-pink) 0 36%, var(--an3s-cyan) 36% 100%); opacity: .9; }
 .waveform::before { position: absolute; inset: 0; background: repeating-linear-gradient(90deg, transparent 0 5px, var(--an3s-deep-space) 5px 8px); content: ""; }

@@ -4,6 +4,7 @@ const scrubber = player?.querySelector('[data-scrubber]');
 const playhead = player?.querySelector('[data-playhead]');
 const timeLabel = player?.querySelector('[data-time]');
 const status = player?.querySelector('[data-status]');
+const controlPath = playButton?.querySelector('path');
 const duration = 222;
 let position = 0;
 let running = false;
@@ -27,6 +28,7 @@ function stopPreview() {
   window.clearInterval(timer);
   playButton?.setAttribute('aria-pressed', 'false');
   playButton?.setAttribute('aria-label', 'Start visual preview');
+  if (controlPath) controlPath.setAttribute('d', 'M15 9l22 15-22 15z');
   if (status) status.textContent = 'Preview is visual only. Connect an approved master recording for audio playback.';
 }
 
@@ -39,6 +41,7 @@ playButton?.addEventListener('click', () => {
   running = true;
   playButton.setAttribute('aria-pressed', 'true');
   playButton.setAttribute('aria-label', 'Pause visual preview');
+  if (controlPath) controlPath.setAttribute('d', 'M16 11h6v26h-6zM27 11h6v26h-6z');
   if (status) status.textContent = 'Visual preview running. No audio is attached.';
   timer = window.setInterval(() => {
     if (!running) return;

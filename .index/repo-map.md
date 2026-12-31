@@ -13,6 +13,7 @@
 | `assets/icons/` | Standalone two-tone icons |
 | `assets/badges/` | Content and AI provenance badges |
 | `assets/templates/` | Lockup, Strata, vinyl, silhouette, and companion vectors |
+| `assets/characters/references/` | Supplied C01/C02 model boards, palette board, and source design notes |
 | `assets/renders/` | Generated raster renders |
 | `assets/prompts/` | Render packets and image/video prompts |
 | `docs/` | Specs, character bible, dataset schema, roadmap, manifest |

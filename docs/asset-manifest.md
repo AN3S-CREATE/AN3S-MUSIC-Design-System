@@ -45,10 +45,10 @@
 | ICO-15 | Two-tone music icon | CREATED_SVG | 48×48 SVG | Parent palette, 2px round strokes | assets/icons/signal-node.svg |
 | ICO-16 | Two-tone music icon | CREATED_SVG | 48×48 SVG | Parent palette, 2px round strokes | assets/icons/halo-ring.svg |
 | ICO-17 | Music icon sprite sheet | CREATED_SVG | 48-unit SVG symbols | Same 2px two-tone icon system | assets/icons/music-icons-sprite.svg |
-| DOC-001 | Character continuity bible | CREATED_CODE | JSON | Identity, proportions, expressions, visemes, wardrobes, materials, lighting and anti-drift | docs/character-bible.an3s-music.json |
+| DOC-001 | Character continuity bible | CREATED_CODE | JSON | Two distinct fictional characters, scene-specific evidence and explicit unknowns; no user likeness mapping | docs/character-bible.an3s-music.json |
 | DOC-002 | Dataset captioning kit | CREATED_CODE | Markdown + JSONL example | Consent-gated naming, split, caption and review rules | docs/lora-dataset-kit.md |
 | DOC-003 | Seven generation templates | CREATED_CODE | Markdown | Seven complete aspect-specific prompt templates | assets/prompts/seven-generation-templates.md |
-| DOC-004 | Raster render packets | PENDING_RASTER_RENDER | Markdown packets for 12 assets | Anchor-first; no unrendered file is claimed as created | assets/prompts/render-packets.md |
+| DOC-004 | Raster render packets | PENDING_RASTER_RENDER | Packets for 13 outputs; two supplied source boards are available | C01/C02 model boards anchor later work; target sizes remain unverified until generated | assets/prompts/render-packets.md |
 | DOC-005 | Brand and production system | CREATED_CODE | Markdown | Positioning, components, platform, print, motion, five-angle analysis and edge cases | docs/production-system.md |
 | DOC-006 | Project architecture index | CREATED_CODE | Markdown | Verified project architecture and decisions | .index/README.md, .index/architecture.md, .index/repo-map.md, .index/decisions.md |
 | DOC-007 | Verified brand allowlist | CREATED_CODE | Markdown | Parent source commit, tokens, fonts and exact asset list | .an3s/brand-lock.md |
@@ -59,23 +59,23 @@
 
 | Asset ID | Category | Status | Dimensions / format | Parent alignment | File path |
 |---|---|---|---|---|---|
-| RAS-001 | Tier 1 anchor portrait | PENDING_RASTER_RENDER | 4:5, 2048×2560 | Approved reference and one halo required | assets/prompts/render-packets.md#r01-tier-1-canonical-anchor-portrait |
-| RAS-002 | Full-body turnaround | PENDING_RASTER_RENDER | 16:9, 3840×2160 | Six views, fixed identity and camera | assets/prompts/render-packets.md#r02-full-body-orthographic-turnaround |
-| RAS-003 | Head turnaround | PENDING_RASTER_RENDER | 16:9, 3840×2160 | Glasses, hair and beard landmark sheet | assets/prompts/render-packets.md#r03-head-and-shoulders-close-up-turnaround |
-| RAS-004 | Expression grid | PENDING_RASTER_RENDER | 16:9, 3840×2160 | E01–E12; fixed face and camera | assets/prompts/render-packets.md#r04-twelve-expression-grid |
-| RAS-005 | Wardrobe comparison | PENDING_RASTER_RENDER | 16:9, 3840×2160 | Five canonical wardrobe tiers | assets/prompts/render-packets.md#r05-five-wardrobe-loadout-comparison |
-| RAS-006 | Props and gear sheet | PENDING_RASTER_RENDER | 16:9, 3840×2160 | Six specified gear items | assets/prompts/render-packets.md#r06-signature-props-and-gear-sheet |
-| RAS-007 | Harmonic Drone companion | PENDING_RASTER_RENDER | 1:1, 2048×2048 | No human face or mascot features | assets/prompts/render-packets.md#r07-harmonic-drone--3-core-companion |
-| RAS-008 | Flagship release artwork | PENDING_RASTER_RENDER | 1:1, 3000×3000 target | Check at 64×64 | assets/prompts/render-packets.md#r08-flagship-release-artwork |
-| RAS-009 | Canvas keyframe | PENDING_RASTER_RENDER | 9:16, 2160×3840 master | Center-safe and motion-safe | assets/prompts/render-packets.md#r09-spotify-canvas-keyframe |
-| RAS-010 | YouTube thumbnail | PENDING_RASTER_RENDER | 16:9, 3840×2160 master | Phone crop and title-safe side | assets/prompts/render-packets.md#r10-youtube-thumbnail |
-| RAS-011 | Lyric backdrop | PENDING_RASTER_RENDER | 16:9, 3840×2160 | Quiet center for lyrics | assets/prompts/render-packets.md#r11-lyric-video-backdrop |
-| RAS-012 | Vinyl sleeve mockup | PENDING_RASTER_RENDER | 1:1 art + 3:2 presentation | Printer dieline and spindle clearance | assets/prompts/render-packets.md#r12-vinyl-sleeve-and-mockup |
-| RAS-013 | Sub-brand lockup and dark-tile badge preview | PENDING_RASTER_RENDER | 1:1, 2048×2048 | Official parent assets locked; no redraw | assets/prompts/render-packets.md#r13-sub-brand-lockup-and-dark-tile-badge-preview |
+| RAS-001 | Character 01 continuity reference | SOURCE_REFERENCE_AVAILABLE | Supplied PNG; actual dimensions to record | Packaged model board; no generated substitute | assets/characters/references/AN3S_Character_01_Model_Board.png |
+| RAS-002 | Character 02 continuity reference | SOURCE_REFERENCE_AVAILABLE | Supplied PNG; actual dimensions to record | Packaged model board; no generated substitute | assets/characters/references/AN3S_Character_02_Model_Board.png |
+| RAS-003 | Duo scene and identity comparison | GENERATED_REVIEWED | PNG, 1672×941 | Separate labeled C01/C02 portraits; no user likeness mapping | assets/renders/character-duo-continuity-comparison.png |
+| RAS-004 | Expression evidence grid | PENDING_RENDER | 16:9 target | Expressions only from supplied references | assets/prompts/render-packets.md#r04-expression-evidence-grid |
+| RAS-005 | Scene-specific wardrobe index | PENDING_RENDER | 16:9 target | Separate C01 and C02; no unseen clothing details | assets/prompts/render-packets.md#r05-scene-specific-wardrobe-index |
+| RAS-006 | Visible props and identity marks | PENDING_RENDER | 16:9 target | Props and marks remain with the character where visible | assets/prompts/render-packets.md#r06-visible-props-and-identity-marks |
+| RAS-007 | Harmonic Drone companion | PENDING_RENDER | 1:1 target | No human face or mascot features | assets/prompts/render-packets.md#r07-harmonic-drone--3-core-companion |
+| RAS-008 | Flagship release artwork | PENDING_RENDER | 1:1 target | Preserve identities; exact text added from assets | assets/prompts/render-packets.md#r08-flagship-release-artwork |
+| RAS-009 | Canvas keyframe | PENDING_RENDER | 9:16 target | Preserve scene continuity and safe area | assets/prompts/render-packets.md#r09-canvas-keyframe |
+| RAS-010 | YouTube thumbnail | PENDING_RENDER | 16:9 target | Keep identity and title/wordmark slots | assets/prompts/render-packets.md#r10-youtube-thumbnail |
+| RAS-011 | Lyric backdrop | PENDING_RENDER | 16:9 target | Quiet center; no character required | assets/prompts/render-packets.md#r11-lyric-video-backdrop |
+| RAS-012 | Vinyl sleeve mockup | PENDING_RENDER | Square art plus 3:2 frame targets | Locked logo and type; spindle safe zone | assets/prompts/render-packets.md#r12-vinyl-sleeve-and-mockup |
+| RAS-013 | Sub-brand lockup and dark-tile badge preview | PENDING_RENDER | 1:1 target | Official parent assets locked; no redraw | assets/prompts/render-packets.md#r13-sub-brand-lockup-and-dark-tile-badge-preview |
 
 ## Workspace-provided inputs
 
-User-supplied covers, banners, logo-style image and ZIP packages remain under the parent workspace's user_supplied/. Historic chat previews remain under chat_files/. They were sorted and copied as received; they are not labeled official parent assets or created by this design-system build.
+User-supplied covers, banners, logo-style image and ZIP packages are sorted under user_supplied/. Historic chat previews are sorted under chat_files/. The packaged C01 and C02 boards and palette board are extracted to assets/characters/references/ for direct use. They remain supplied references, not official parent assets or new generated output.
 
 ## Gap-closure scorecard
 
@@ -84,8 +84,8 @@ User-supplied covers, banners, logo-style image and ZIP packages remain under th
 - Tokens, CSS and Tailwind: created.
 - Lockup, badges, icon set, sprite, Strata, vinyl and silhouette SVGs: created.
 - UI component preview: created; visual player interactions work without claiming audio playback.
-- Character bible and dataset kit: created; public digital-twin and training use remains consent-gated.
+- Character bible: corrected to map the two supplied fictional characters independently, with scene-specific props and explicit GAPs.
 - Seven reusable prompts: created.
-- Raster render outputs: 0 created; 13 execution-ready packets remain pending.
+- Generated raster outputs: 1 reviewed duo continuity sheet (1672×941). Two supplied character reference boards are available; 10 follow-on packets remain pending.
 - Hex audit and file-link verification: run before final delivery and recorded in the session checkpoint.
 
