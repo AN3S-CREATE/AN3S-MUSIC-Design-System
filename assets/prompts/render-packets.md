@@ -2,7 +2,7 @@
 
 ## Character reference correction
 
-The previous packet draft incorrectly treated the AN3S parent key visual as the character anchor and described one artist persona. That path is retired. This build maps the two fictional characters shown in the supplied designs: Character 01 (rugged dark-haired man) and Character 02 (curly-haired man). Neither is identified as the user. The packaged model boards are the current visual anchors; the parent founder visual is not a character reference.
+This build maps the two recurring fictional music-story characters: C01 (rugged dark-haired man) and C02 (curly-haired man). The newly supplied campaign covers listed in `docs/character-source-map.md` are the primary source; packaged model boards are supplemental references.
 
 ## Shared constraints
 
@@ -15,8 +15,8 @@ The previous packet draft incorrectly treated the AN3S parent key visual as the 
 
 | ID | Asset | Ratio / target | Reference slots | Prompt-specific instruction | Status |
 |---|---|---|---|---|---|
-| R01 | Character 01 continuity sheet | 16:9, 3840×2160 target | `assets/characters/references/AN3S_Character_01_Model_Board.png` | Show only source-supported front/three-quarter evidence, scar, hair, face and visible clothing. Label unsupported side/back anatomy GAP; no invented full-body design. | `[SOURCE_BOARD_AVAILABLE]` |
-| R02 | Character 02 continuity sheet | 16:9, 3840×2160 target | `assets/characters/references/AN3S_Character_02_Model_Board.png` | Show only source-supported face, curls, earring, chest compass tattoo and visible clothing. Label unsupported side/back anatomy and tattoo extent GAP. | `[SOURCE_BOARD_AVAILABLE]` |
+| R01 | Character 01 continuity sheet | 16:9, 3840×2160 target | C01 campaign images in `docs/character-source-map.md`; packaged C01 board is supplemental | Show only source-supported front/three-quarter evidence, scar, hair, face and visible clothing. Label unsupported side/back anatomy GAP; no invented full-body design. | `[SOURCE_REFERENCE_AVAILABLE]` |
+| R02 | Character 02 continuity sheet | 16:9, 3840×2160 target | C02 campaign images in `docs/character-source-map.md`; packaged C02 board is supplemental | Show only source-supported face, curls, earring, chest compass tattoo and visible clothing. Label unsupported side/back anatomy and tattoo extent GAP. | `[SOURCE_REFERENCE_AVAILABLE]` |
 | R03 | Duo scene and identity comparison | 16:9 target; generated PNG 1672×941 | Both supplied character boards | Neutral side-by-side evidence view; labels C01/C02; no invented biography. **Generated and visually reviewed.** | `[GENERATED_REVIEWED]` |
 | R04 | Expression evidence grid | 16:9, 3840×2160 target | Separate C01 and C02 model boards plus supplied story covers | Two labeled sections; record only expressions visible in supplied references. Do not assign one character's expression or face to the other. | `[PENDING_RENDER]` |
 | R05 | Scene-specific wardrobe index | 16:9, 3840×2160 target | Supplied campaign art and both character boards | Make separate C01/C02 columns; list only clothing actually shown, including hospital wear only in hospital scenes. Do not invent unseen outfit backs. | `[PENDING_RENDER]` |

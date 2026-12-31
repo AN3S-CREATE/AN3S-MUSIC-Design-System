@@ -17,3 +17,4 @@
 | `assets/renders/` | Generated raster renders |
 | `assets/prompts/` | Render packets and image/video prompts |
 | `docs/` | Specs, character bible, dataset schema, roadmap, manifest |
+| `docs/character-source-map.md` | Fictional C01/C02 identity map and source-cover index |

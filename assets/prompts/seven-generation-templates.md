@@ -1,6 +1,6 @@
 # Seven Image Generation Templates
 
-These templates use the two separate fictional character boards at `assets/characters/references/`. Character 01 and Character 02 are the only character labels; do not identify either as the user or invent names. Match each template to the supplied story artwork. Preserve only visible source details and mark unknown anatomy, wardrobes, tattoos or props as GAP. Exact brand marks and song titles are added later with locked assets.
+These templates use the supplied story artwork catalogued in `docs/character-source-map.md`. Character 01 and Character 02 are the only character labels; do not invent names. Match each template to the chosen story art. Preserve visible source details and mark unknown anatomy, wardrobes, tattoos or props as GAP. Exact brand marks and song titles are added later with locked assets.
 
 ## 1. Release artwork — square
 
@@ -46,7 +46,7 @@ Create square instrumental art around the supplied abstract Harmonic Drone bluep
 
 ## Shared review lock
 
-- Use the selected reference image(s) directly; no parent founder portrait as a character anchor.
+- Use the selected supplied story image(s) directly as character references.
 - Preserve separate faces and scene-specific wardrobe, medical equipment, tattoos and accessories.
 - Match scene lighting from the chosen reference. Technical sheets use neutral even light.
 - Never invent unseen details. Exact logos and title lettering are overlaid from locked assets after image creation.

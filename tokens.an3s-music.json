@@ -16,7 +16,7 @@
         {
           "name": "void",
           "value": "#000000",
-          "usage": "The outer black of the key visual: poster and slide bleeds, the far end of `gradient-space`, the base under `Starfield`. Every ink and glow reads on it."
+          "usage": "The outer black of the brand ground: poster and slide bleeds, the far end of `gradient-space`, the base under `Starfield`. Every ink and glow reads on it."
         },
         {
           "name": "deep-space",
@@ -148,7 +148,7 @@
               "lineHeight": "60px",
               "fontWeight": 300,
               "letterSpacing": "0.04em",
-              "sample": "ANDRIES",
+              "sample": "AN3S",
               "usage": "First line of a name lockup, or the quiet half of a two-line statement. Uppercase, `ink`; always paired with `name-bold` beneath it."
             },
             {
@@ -157,7 +157,7 @@
               "lineHeight": "60px",
               "fontWeight": 800,
               "letterSpacing": "0.02em",
-              "sample": "LIEBENBERG",
+              "sample": "MUSIC",
               "usage": "Second line of a name lockup, or the one loud word of a slide. Uppercase, `ink`; two words at most."
             },
             {
@@ -326,7 +326,7 @@
         {
           "name": "radius-lg",
           "value": "18px",
-          "usage": "Panels (AWARDS, CORE WORK) and image frames; measured from the key visual."
+          "usage": "Panels and image frames; measured from the supplied brand layout."
         },
         {
           "name": "radius-full",
@@ -416,7 +416,7 @@
       ]
     },
     "motion": {
-      "note": "Light first, travel last (Motion v1, approved by Andries 2026-10-18). Four durations, one stagger and two curves; anything else is cut. Everything is still under prefers-reduced-motion.",
+      "note": "Light first, travel last (Motion v1). Four durations, one stagger and two curves; anything else is cut. Everything is still under prefers-reduced-motion.",
       "tokens": [
         {
           "name": "motion-fast",

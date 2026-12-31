@@ -1,6 +1,6 @@
 # Architecture
 
-- `tokens.an3s-music.json` is the additive token source. Parent colors and type system are preserved verbatim.
+- `tokens.an3s-music.json` is the additive token source. Parent numeric, color and type values are preserved; personal sample names are generalized for this music project.
 - `an3s-music.css` and `tailwind.an3s-music.config.js` map those source tokens to delivery formats.
 - `src/` contains importable components; `assets/` contains copied parent assets, standalone vectors, supplied character references, and reviewed render outputs.
 - `docs/` holds positioning, production, governance, and implementation guidance.

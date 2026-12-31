@@ -1,6 +1,6 @@
 # Verified Brand Allowlist
 
-- **Source:** `C:\Users\creat\AppData\Local\Temp\an3s-design-system`
+- **Source:** Verified parent repository snapshot; commit recorded below. Local machine path omitted.
 - **Branch / commit:** `main` @ `7d2a913`
 - **Read date:** 2026-12-31
 - **Source file:** `project/tokens.json`
@@ -56,7 +56,6 @@
 - `project/assets/Icons/innovation-mentorship.svg`
 - `project/assets/Icons/sales-leadership.svg`
 - `project/assets/Icons/web-app-development.svg`
-- `project/assets/Imagery/an3s-key-visual.webp`
 - `project/assets/Imagery/an3s-share.png`
 - `project/assets/Logos/an3s-loader.svg`
 - `project/assets/Logos/an3s-mark-180.png`
@@ -67,6 +66,8 @@
 - `project/assets/Logos/an3s-wordmark.png`
 - `project/assets/Logos/an3s-wordmark.svg`
 
-Copied byte-for-byte into `assets/brand/`: `an3s-wordmark-flat.svg`, `an3s-wordmark.svg`, `an3s-mark.svg`, `an3s-key-visual.webp`.
+Copied byte-for-byte into `assets/brand/`: `an3s-wordmark-flat.svg`, `an3s-wordmark.svg`, `an3s-mark.svg`.
+
+The parent key visual is excluded from this music project. The fictional story-character references under `user_supplied/assets/covers/` are the character source of truth.
 
 The parent source's `name-light` and `name-bold` line-height is 60px (not the pasted 68px); source tokens are authoritative and remain unmodified.

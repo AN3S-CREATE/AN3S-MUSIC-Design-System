@@ -134,10 +134,10 @@ Neon RGB values do not guarantee a CMYK match. Keep the sRGB master, request a p
 
 ## Definition of Done
 
-- Parent token values and official assets remain byte-identical and unmodified.
+- Parent numeric, color and type values remain unchanged; approved logo and mark assets remain byte-identical.
 - All created JSON parses; CSS, Tailwind, HTML, JavaScript and SVG files have no placeholder code or broken local references.
 - All new color literals match the verified allowlist; visual assets use approved fonts and parent grounds.
-- The T1 anchor is approved before dependent raster sheets are rendered.
+- C01 and C02 are reviewed against their separate supplied story references before dependent raster sheets are rendered.
 - Every raster packet is marked pending until a real output is saved and reviewed.
 - Platform crop, 64px thumbnail, reduced-motion and print-proof checks are recorded per release.
 - Likeness, collaborator, training and AI-provenance decisions are written in the release record before publication.
